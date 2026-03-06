@@ -1,0 +1,1 @@
+{"uuid":"6bad9218-6ee6-49e6-af84-5149d077c86c","name":"testcases.SchemaTests","children":["18f3d04c-1c66-441f-810f-573e52f3b3f2"],"befores":[{"name":"setup","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1772697592179,"stop":1772697592660}],"afters":[],"start":1772697592127,"stop":1772697597398}
